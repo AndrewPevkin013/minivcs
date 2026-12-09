@@ -5,7 +5,7 @@
 int main(int argc, char* argv[]) {
 
     if (argc < 2) {
-        printf("minivcs: missing command\n");
+        fprintf(stderr, "minivcs: missing command\n");
         printf("Try 'minivcs help'\n");
         return 1;
     }
@@ -18,11 +18,12 @@ int main(int argc, char* argv[]) {
         } else if (strcmp(argv[1], "status") == 0) {
             command_status();
         } else {
-            printf("minivcs: unknown command \'%s\'\n", argv[1]);
+            fprintf(stderr, "minivcs: unknown command \'%s\'\n", argv[1]);
             return 1;
         }
     } else {
-        printf("Usage: %s <command>\n", argv[0]);
+        fprintf(stderr, "Usage: %s <command>\n", argv[0]);
+        return 1;
     }
 
     return 0;

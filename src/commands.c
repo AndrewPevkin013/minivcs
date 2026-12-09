@@ -1,11 +1,11 @@
 #include "commands.h"
 #include <stdio.h>
 
-void command_init() {
+void command_init(void) {
     printf("Initializing repository...\n");
 }
 
-void command_help() {
+void command_help(void) {
     printf("minivcs - a tiny version control system\n"
                 "\tUsage:\n"
                     "\tminivcs <command>\n"
@@ -15,6 +15,6 @@ void command_help() {
                     "\t\thelp      Show this help\n");
 }
 
-void command_status() {
+void command_status(void) {
     printf("Checking repository status...\n");
 }
